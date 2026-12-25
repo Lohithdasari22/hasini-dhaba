@@ -3,16 +3,18 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HASNI DHABA | Royal Taste</title>
-<meta name="description" content="Explore the complete food menu of Hasni Dhaba.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10291d">
+<title>HASNI DHABA | Authentic Taste</title>
+<meta name="description" content="Explore the complete menu of Hasni Dhaba, featuring delicious starters, curries, biryanis and fried rice.">
+
 <style>
-:root {
+:root{
  --green:#10291d;
  --green2:#1b422d;
- --red:#8c202b;
- --gold:#d5b15d;
- --cream:#f8f0df;
+ --red:#8d202b;
+ --gold:#d6b45e;
+ --cream:#f7efdf;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -21,87 +23,126 @@ body{
  font-family:Georgia,serif;
 }
 header{
- text-align:center;padding:65px 15px 48px;
- background:linear-gradient(135deg,#071b11,#244b32);
+ text-align:center;padding:65px 15px 50px;
+ background:linear-gradient(140deg,#07190f,#285337);
  border-bottom:2px solid var(--gold);
 }
 .logo{
- color:var(--gold);font-size:clamp(38px,8vw,68px);
+ color:var(--gold);font-size:clamp(37px,8vw,70px);
  letter-spacing:5px;margin:0;
+ text-shadow:0 4px 15px #0008;
 }
-.subtitle{letter-spacing:4px;font-size:12px;margin-top:15px}
-header p{color:#e4d5b3}
+.subtitle{
+ color:#f0dfb5;letter-spacing:4px;
+ font-size:12px;margin-top:15px;
+}
+header p{color:#e7d8b7}
 nav{
  position:sticky;top:0;z-index:10;
- background:#0b2016;text-align:center;
- padding:12px 5px;border-bottom:1px solid var(--gold);
+ background:#091d13;padding:12px 8px;
+ text-align:center;border-bottom:1px solid var(--gold);
 }
 nav a{
- display:inline-block;color:var(--gold);
- text-decoration:none;font-size:12px;margin:5px 9px;
+ color:var(--gold);text-decoration:none;
+ font-size:12px;display:inline-block;
+ margin:6px 9px;
 }
 .hero{text-align:center;padding:35px 15px}
-.hero h2{color:var(--gold);font-size:30px;letter-spacing:4px}
-.hero p{line-height:1.8;color:#dfd1b1}
-.container{max-width:1200px;margin:auto;padding:15px}
-.category{padding-top:30px;scroll-margin-top:70px}
+.hero h2{
+ color:var(--gold);font-size:32px;letter-spacing:4px;
+}
+.hero p{color:#dfd0ae;line-height:1.8}
+.container{max-width:1250px;margin:auto;padding:15px}
+.category{
+ padding-top:25px;
+ scroll-margin-top:65px;
+}
 .category h2{
  text-align:center;color:var(--gold);
- letter-spacing:2px;font-size:23px;
- border-bottom:1px solid #947a40;
- padding-bottom:16px;margin-bottom:23px;
+ font-size:23px;letter-spacing:2px;
+ border-bottom:1px solid #947b43;
+ padding-bottom:16px;margin-bottom:24px;
 }
 .food-grid{
- display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
- gap:15px;
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:16px;
 }
 .food-card{
- background:var(--cream);color:#173424;
- border:1px solid var(--gold);border-radius:10px;
- overflow:hidden;text-align:center;
+ background:var(--cream);color:#173524;
+ border:1px solid var(--gold);
+ border-radius:11px;overflow:hidden;
+ text-align:center;min-width:0;
+ box-shadow:0 4px 12px #0003;
  transition:transform .25s;
 }
 .food-card:hover{transform:translateY(-4px)}
+.photo-wrap{
+ width:100%;height:190px;
+ background:#e5dcc8;position:relative;
+}
 .food-card img{
- width:100%;height:175px;object-fit:cover;
- display:block;background:#ded4bf;
+ width:100%;height:100%;object-fit:cover;
+ display:block;
+}
+.photo-loading{
+ position:absolute;inset:0;
+ display:flex;align-items:center;justify-content:center;
+ color:#735c2f;font-size:12px;
+ background:#eee4d0;
 }
 .food-card h3{
  font-size:15px;line-height:1.4;
- min-height:39px;margin:10px 5px 3px;
+ min-height:40px;margin:12px 5px 3px;
 }
 .price{
- color:var(--red);font-weight:bold;
- font-size:19px;padding:4px 5px 13px;
+ color:var(--red);font-size:19px;
+ font-weight:bold;padding:5px 5px 14px;
 }
+.photo-credit{
+ display:block;font-size:10px;
+ color:#786239;padding:0 5px 8px;
+ text-decoration:none;
+}
+.photo-credit:hover{text-decoration:underline}
 .contact{
- text-align:center;background:#1b422d;
+ text-align:center;padding:45px 15px;
+ background:var(--green2);
  border-top:2px solid var(--gold);
- padding:40px 15px;margin-top:45px;
+ margin-top:45px;
 }
-.contact h2{color:var(--gold)}
-.contact a{color:#f1d58c}
+.contact h2{color:var(--gold);letter-spacing:2px}
+.contact p{line-height:1.8}
+.contact a{color:#f4d88f}
 .qr{
- background:var(--cream);color:#183324;
- max-width:380px;margin:30px auto;padding:25px;
- border-radius:12px;text-align:center;
+ max-width:390px;margin:30px auto;
+ background:var(--cream);color:#173524;
+ text-align:center;padding:25px;
+ border-radius:12px;
 }
 .qr h2{color:var(--red)}
-.qr img{width:210px;height:210px}
-button{
- background:var(--red);color:white;border:0;
- padding:12px 22px;border-radius:5px;cursor:pointer;
+.qr img{width:210px;height:210px;background:white}
+.qr button{
+ display:block;margin:12px auto;
+ padding:12px 22px;
+ background:var(--red);color:white;
+ border:0;border-radius:5px;cursor:pointer;
 }
-footer{text-align:center;padding:20px;color:var(--gold)}
-@media(max-width:420px){
+footer{
+ text-align:center;padding:23px;
+ color:var(--gold);font-size:12px;
+}
+@media(max-width:480px){
  .food-grid{gap:9px}
- .food-card img{height:125px}
- .food-card h3{font-size:13px}
+ .photo-wrap{height:135px}
+ .food-card h3{font-size:13px;min-height:40px}
  .price{font-size:17px}
- .container{padding:10px}
+ .container{padding:9px}
+ nav a{margin:5px;font-size:11px}
 }
 </style>
 </head>
+
 <body>
 
 <header>
@@ -111,10 +152,13 @@ footer{text-align:center;padding:20px;color:var(--gold)}
 </header>
 
 <nav>
- <a href="#veg-starters">VEG</a>
+ <a href="#veg-starters">VEG STARTERS</a>
  <a href="#egg">EGG</a>
- <a href="#veg-curries">CURRIES</a>
+ <a href="#veg-curries">VEG CURRIES</a>
+ <a href="#nonveg-curries">NON-VEG CURRIES</a>
  <a href="#nonveg-starters">STARTERS</a>
+ <a href="#fish">FISH</a>
+ <a href="#prawn">PRAWN</a>
  <a href="#biryani">BIRYANI</a>
  <a href="#fried-rice">FRIED RICE</a>
  <a href="#contact">CONTACT</a>
@@ -122,11 +166,11 @@ footer{text-align:center;padding:20px;color:var(--gold)}
 
 <section class="hero">
  <h2>OUR MENU</h2>
- <p>Discover delicious flavours, freshly prepared.<br>
- Choose your favourites from our menu.</p>
+ <p>Fresh ingredients. Rich flavours.<br>
+ Discover your favourites at Hasni Dhaba.</p>
 </section>
 
-<main class="container" id="menu">
+<main class="container">
  <div id="allCategories"></div>
 </main>
 
@@ -134,23 +178,34 @@ footer{text-align:center;padding:20px;color:var(--gold)}
  <h2>CONTACT HASNI DHABA</h2>
  <p>For orders and enquiries</p>
  <p id="phone">Contact number coming soon</p>
- <p>We look forward to serving you!</p>
+ <p>Thank you for visiting Hasni Dhaba!</p>
 </section>
 
 <section class="qr">
  <h2>SCAN OUR MENU</h2>
- <p>Scan this QR code to visit our website.</p>
+ <p>Scan the QR code to open our restaurant website.</p>
  <img id="qrImage" alt="Hasni Dhaba website QR code">
- <br><br>
+ <p id="qrStatus">QR code for the current website address</p>
  <button onclick="downloadQR()">Download QR Code</button>
 </section>
 
-<footer>© HASNI DHABA · ALL RIGHTS RESERVED</footer>
+<footer>
+ © HASNI DHABA · ALL RIGHTS RESERVED
+</footer>
 
 <script>
+/* RESTAURANT CONTACT NUMBER
+   Replace this when you receive the number.
+*/
+const CONTACT_NUMBER = "";
+
+/* ALL RESTAURANT MENU ITEMS */
+
 const menus = [
 {
-id:"veg-starters", title:"VEG STARTERS", items:[
+id:"veg-starters",
+title:"VEG STARTERS",
+items:[
 ["Veg Manchuria","150"],
 ["Paneer Manchuria","190"],
 ["Chilli Paneer","200"],
@@ -164,7 +219,9 @@ id:"veg-starters", title:"VEG STARTERS", items:[
 ["Crispy Corn","180"]
 ]},
 {
-id:"egg",title:"EGG ITEMS",items:[
+id:"egg",
+title:"EGG ITEMS",
+items:[
 ["Egg Bhurji","130"],
 ["Egg Keema","130"],
 ["Boiled Egg (2 Pieces)","50"],
@@ -172,7 +229,9 @@ id:"egg",title:"EGG ITEMS",items:[
 ["Egg Manchuria","150"]
 ]},
 {
-id:"veg-curries",title:"VEG CURRIES",items:[
+id:"veg-curries",
+title:"VEG CURRIES",
+items:[
 ["Mixed Veg Curry","160"],
 ["Paneer Curry","180"],
 ["Kadai Paneer","180"],
@@ -187,7 +246,9 @@ id:"veg-curries",title:"VEG CURRIES",items:[
 ["Kaju Capsicum","200"]
 ]},
 {
-id:"nonveg-curries",title:"NON-VEG CURRIES",items:[
+id:"nonveg-curries",
+title:"NON-VEG CURRIES",
+items:[
 ["Chicken Bone Curry","160"],
 ["Chicken Boneless Curry","220"],
 ["Butter Chicken Curry","230"],
@@ -201,7 +262,9 @@ id:"nonveg-curries",title:"NON-VEG CURRIES",items:[
 ["Prawn Curry","240"]
 ]},
 {
-id:"nonveg-starters",title:"NON-VEG STARTERS",items:[
+id:"nonveg-starters",
+title:"NON-VEG STARTERS",
+items:[
 ["Chicken Lollipop (4/6 Pieces)","200/280"],
 ["Chilli Wings (10 Pieces)","200"],
 ["Chicken Manchuria","220"],
@@ -224,14 +287,18 @@ id:"nonveg-starters",title:"NON-VEG STARTERS",items:[
 ["Crispy Chicken","240"]
 ]},
 {
-id:"fish",title:"FISH STARTERS",items:[
+id:"fish",
+title:"FISH STARTERS",
+items:[
 ["Apollo Fish Fry","200"],
 ["Apollo Fish Roast","180"],
 ["Chilli Fish","180"],
 ["Fish Fry (2 Pieces, Bone)","150"]
 ]},
 {
-id:"prawn",title:"PRAWN STARTERS",items:[
+id:"prawn",
+title:"PRAWN STARTERS",
+items:[
 ["Prawn Fry","230"],
 ["Chilli Prawn","250"],
 ["Loose Prawn","220"],
@@ -240,7 +307,9 @@ id:"prawn",title:"PRAWN STARTERS",items:[
 ["Mutton Fry","320"]
 ]},
 {
-id:"biryani",title:"NON-VEG BIRYANIS",items:[
+id:"biryani",
+title:"NON-VEG BIRYANIS",
+items:[
 ["Dum Biryani","200/300"],
 ["Fry Piece Biryani","190/290"],
 ["Apollo Fish Biryani","220/300"],
@@ -256,7 +325,9 @@ id:"biryani",title:"NON-VEG BIRYANIS",items:[
 ["Plain Biryani","120"]
 ]},
 {
-id:"fried-rice",title:"NON-VEG FRIED RICE (RED / FULL)",items:[
+id:"red-rice",
+title:"NON-VEG FRIED RICE (RED / FULL)",
+items:[
 ["Egg Fried Rice","120/200"],
 ["Chicken Fried Rice","180/250"],
 ["S.P. Chicken Fried Rice","220/320"],
@@ -266,7 +337,9 @@ id:"fried-rice",title:"NON-VEG FRIED RICE (RED / FULL)",items:[
 ["Mixed Fried Rice (Chicken, Fish, Prawn)","260/360"]
 ]},
 {
-id:"normal-rice",title:"FRIED RICE (NORMAL RICE)",items:[
+id:"normal-rice",
+title:"FRIED RICE (NORMAL RICE)",
+items:[
 ["Veg Fried Rice","80"],
 ["Egg Fried Rice","100"],
 ["Chicken Fried Rice","160"],
@@ -277,7 +350,9 @@ id:"normal-rice",title:"FRIED RICE (NORMAL RICE)",items:[
 ["S.P. Mushroom Fried Rice","200/280"]
 ]},
 {
-id:"veg-rice",title:"VEG FRIED RICE",items:[
+id:"veg-rice",
+title:"VEG FRIED RICE",
+items:[
 ["Veg Fried Rice","100/160"],
 ["S.P. Veg Fried Rice","180/250"],
 ["Kaju Fried Rice","190/280"],
@@ -287,63 +362,199 @@ id:"veg-rice",title:"VEG FRIED RICE",items:[
 ]}
 ];
 
-const root=document.getElementById("allCategories");
-let imageNumber=0;
+/* BUILD EVERY FOOD CARD */
 
-menus.forEach(category=>{
- const section=document.createElement("section");
- section.className="category";
- section.id=category.id;
+const root = document.getElementById("allCategories");
 
- const heading=document.createElement("h2");
- heading.textContent="✦ "+category.title+" ✦";
+menus.forEach(category => {
+ const section = document.createElement("section");
+ section.className = "category";
+ section.id = category.id;
+
+ const heading = document.createElement("h2");
+ heading.textContent = "✦ " + category.title + " ✦";
  section.appendChild(heading);
 
- const grid=document.createElement("div");
- grid.className="food-grid";
+ const grid = document.createElement("div");
+ grid.className = "food-grid";
 
- category.items.forEach(([name,price])=>{
-  imageNumber++;
+ category.items.forEach(([name, price]) => {
+  const card = document.createElement("article");
+  card.className = "food-card";
 
-  const card=document.createElement("article");
-  card.className="food-card";
+  const wrap = document.createElement("div");
+  wrap.className = "photo-wrap";
 
-  const img=document.createElement("img");
-  img.alt=name;
-  img.loading="lazy";
-  img.src="https://loremflickr.com/640/420/"+encodeURIComponent(name+",Indian food")+"?lock="+imageNumber;
-  img.onerror=()=>{
-   img.onerror=null;
-   img.src="https://placehold.co/640x420/173424/D5B15D?text="+encodeURIComponent(name);
+  const loading = document.createElement("div");
+  loading.className = "photo-loading";
+  loading.textContent = "Loading food photograph...";
+
+  const img = document.createElement("img");
+  img.alt = name;
+  img.loading = "lazy";
+  img.decoding = "async";
+  img.style.display = "none";
+
+  const title = document.createElement("h3");
+  title.textContent = name;
+
+  const cost = document.createElement("div");
+  cost.className = "price";
+  cost.textContent = "₹" + price;
+
+  const credit = document.createElement("a");
+  credit.className = "photo-credit";
+  credit.target = "_blank";
+  credit.rel = "noopener noreferrer";
+  credit.textContent = "Finding photograph...";
+
+  img.onload = () => {
+   loading.style.display = "none";
+   img.style.display = "block";
   };
 
-  const title=document.createElement("h3");
-  title.textContent=name;
+  img.onerror = () => {
+   loading.textContent = "Photograph unavailable";
+   img.style.display = "none";
+  };
 
-  const cost=document.createElement("div");
-  cost.className="price";
-  cost.textContent="₹"+price;
-
-  card.append(img,title,cost);
+  wrap.append(loading,img);
+  card.append(wrap,title,cost,credit);
   grid.appendChild(card);
+
+  card.dataset.photoName = name;
+  card._photo = {img,credit,loading};
  });
 
  section.appendChild(grid);
  root.appendChild(section);
 });
 
-// Website QR code. Regenerate after connecting your final domain.
-const websiteURL=window.location.origin+window.location.pathname;
-const qrURL="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data="+encodeURIComponent(websiteURL);
-document.getElementById("qrImage").src=qrURL;
+/* REAL FOOD PHOTO SEARCH
+   Searches Wikimedia Commons separately for each dish.
+   Limits simultaneous requests to avoid overloading the service.
+*/
 
-function downloadQR(){
- const link=document.createElement("a");
- link.href=qrURL;
- link.download="Hasni-Dhaba-QR.png";
- link.target="_blank";
- link.click();
+async function searchFoodPhoto(name, img, credit, loading) {
+ const query = name + " Indian food";
+
+ const url =
+ "https://commons.wikimedia.org/w/api.php" +
+ "?action=query" +
+ "&generator=search" +
+ "&gsrnamespace=6" +
+ "&gsrlimit=8" +
+ "&gsrsearch=" + encodeURIComponent(query) +
+ "&prop=imageinfo" +
+ "&iiprop=url" +
+ "&iiurlwidth=640" +
+ "&format=json" +
+ "&origin=*";
+
+ try {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error("Image search failed");
+
+  const data = await response.json();
+  const pages = Object.values(data.query?.pages || {});
+
+  const result = pages.find(page =>
+   page.imageinfo &&
+   page.imageinfo[0] &&
+   page.imageinfo[0].thumburl
+  );
+
+  if (!result) throw new Error("No matching image");
+
+  const photo = result.imageinfo[0];
+
+  credit.href = photo.descriptionurl || "#";
+  credit.textContent = "View photo source";
+
+  img.src = photo.thumburl;
+
+ } catch(error) {
+  loading.textContent = "No matching photograph found";
+  credit.textContent = "Image unavailable";
+ }
+}
+
+/* PROCESS IMAGE SEARCHES IN SMALL BATCHES */
+
+const cards = [...document.querySelectorAll(".food-card")];
+
+async function loadAllPhotos(){
+ const concurrency = 4;
+ let next = 0;
+
+ async function worker(){
+  while(next < cards.length){
+   const card = cards[next++];
+   const {img,credit,loading} = card._photo;
+
+   await searchFoodPhoto(
+    card.dataset.photoName,
+    img,
+    credit,
+    loading
+   );
+
+   // Brief pause between searches
+   await new Promise(resolve => setTimeout(resolve,350));
+  }
+ }
+
+ await Promise.all(
+  Array.from(
+   {length:concurrency},
+   () => worker()
+  )
+ );
+}
+
+loadAllPhotos();
+
+/* CONTACT NUMBER */
+
+const phoneElement = document.getElementById("phone");
+
+if(CONTACT_NUMBER){
+ const link = document.createElement("a");
+ link.href = "tel:" + CONTACT_NUMBER;
+ link.textContent = CONTACT_NUMBER;
+ phoneElement.replaceChildren(link);
+}
+
+/* QR CODE FOR CURRENT WEBSITE ADDRESS */
+
+const websiteURL =
+ window.location.origin + window.location.pathname;
+
+const qrURL =
+ "https://api.qrserver.com/v1/create-qr-code/" +
+ "?size=300x300&data=" + encodeURIComponent(websiteURL);
+
+document.getElementById("qrImage").src = qrURL;
+
+async function downloadQR(){
+ try{
+  const response = await fetch(qrURL);
+  if(!response.ok) throw new Error("QR unavailable");
+
+  const blob = await response.blob();
+  const objectURL = URL.createObjectURL(blob);
+
+  const link = document.createElement("a");
+  link.href = objectURL;
+  link.download = "Hasni-Dhaba-QR.png";
+  link.click();
+
+  URL.revokeObjectURL(objectURL);
+ }catch(error){
+  window.open(qrURL,"_blank");
+ }
 }
 </script>
+
 </body>
 </html>
